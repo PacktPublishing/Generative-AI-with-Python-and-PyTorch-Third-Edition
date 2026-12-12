@@ -1,0 +1,12 @@
+# Python 3.12.5
+ipython==9.16.1
+jupyterlab==4.5.4
+ipykernel==7.4.0
+requests==2.34.2
+ollama==0.6.5
+openai==3.68.0
+pillow==12.3.0
+matplotlib==3.11.1
+torch==2.14.1
+transformers==5.18.0
+diffusers==0.43.0
